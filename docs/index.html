@@ -68,11 +68,15 @@
 
     .subtitle {
       margin-top: 0;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1rem;
       font-size: 1.05rem;
       color: var(--muted);
+    }
+
+    .hero-action {
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.25rem;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 1rem;
     }
 
     h2 {
@@ -121,11 +125,25 @@
       font-size: 0.95rem;
       padding: 0.7rem 1.4rem;
       border-radius: 6px;
-      transition: background-color 0.15s ease;
+      transition: background-color 0.15s ease, transform 0.1s ease;
     }
 
     .btn:hover {
       background-color: var(--accent-hover);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(127, 127, 127, 0.12);
     }
 
     footer {
@@ -140,6 +158,9 @@
   <main class="container">
     <h1>Desi Velocity 3D</h1>
     <p class="subtitle">The ultimate Indian tractor &amp; vehicle simulation experience by Thoi Studios</p>
+    <div class="hero-action">
+      <a href="https://github.com/Yuvi9800/game/releases/latest/download/Desi.Velocity.3D.apk" class="btn" target="_blank" rel="noopener noreferrer">Download APK</a>
+    </div>
 
     <p>
       Welcome to <strong>Desi Velocity 3D</strong> &mdash; the ultimate Indian tractor &amp;
@@ -183,7 +204,7 @@
     </ul>
 
     <div class="actions">
-      <a href="privacy_policy.html" class="btn">View Privacy Policy</a>
+      <a href="privacy-policy.html" class="btn btn-secondary">View Privacy Policy</a>
     </div>
 
     <footer>
